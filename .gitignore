@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/config/.env
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Hardhat / Blockchain
+contracts/artifacts/
+contracts/cache/
+contracts/typechain-types/
+coverage/
+coverage.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Misc
+*.tgz
+.cache/
+.parcel-cache/
+
+# Secrets & Keys (NEVER commit these)
+*.pem
+*.key
+*.secret
+private-key.txt
+mnemonic.txt

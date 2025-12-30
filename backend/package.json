@@ -1,0 +1,49 @@
+{
+  "name": "asset-alchemist-backend",
+  "version": "1.0.0",
+  "description": "Backend server and AI agents for Asset Alchemist RWA tokenization platform",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "build": "echo 'No build step required for JS backend'",
+    "test": "jest --coverage",
+    "test:watch": "jest --watch",
+    "lint": "eslint src/ --ext .js"
+  },
+  "dependencies": {
+    "@langchain/openai": "^0.3.0",
+    "langchain": "^0.3.0",
+    "@langchain/core": "^0.3.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.11.1",
+    "mongoose": "^8.2.0",
+    "axios": "^1.6.7",
+    "joi": "^17.12.2",
+    "uuid": "^9.0.1",
+    "winston": "^3.11.0",
+    "express-rate-limit": "^7.1.5",
+    "@tensorflow/tfjs-node": "^4.17.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.0",
+    "supertest": "^6.3.4",
+    "eslint": "^8.57.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "rwa",
+    "tokenization",
+    "ai-agents",
+    "langchain",
+    "blockchain"
+  ]
+}
